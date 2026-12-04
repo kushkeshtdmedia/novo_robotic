@@ -89,6 +89,7 @@ const validRoutes = new Set([
   '/blog/robotic-bariatric-surgery-ghaziabad',
   '/blog/gastrointestinal-surgery-ghaziabad-delhi-ncr',
   '/blog/gallbladder-stones-treatment-ghaziabad',
+  '/blog/robotic-bikini-line-cholecystectomy-ghaziabad',
 ]);
 
 const routes = Object.keys(seoData).filter((route) => validRoutes.has(route));

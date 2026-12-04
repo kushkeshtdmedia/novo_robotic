@@ -25,23 +25,26 @@ import TeleRoboticSurgery from './pages/services/TeleRoboticSurgery.tsx';
 import SleeveVsBypassBlog from './pages/blog/SleeveVsBypassBlog.tsx';
 import LaparoscopicVsRoboticSurgery from './pages/blog/LaparoscopicVsRoboticSurgery.tsx';
 import HerniaSignsAndSymptoms from './pages/blog/HerniaSignsAndSymptoms.tsx';
-import BlogIndex from "./pages/blog/BlogIndex";
+import BlogIndex from './pages/blog/BlogIndex';
 import ScrollToTop from './components/ScrollToTop.tsx';
 import BariacticBlog from './pages/blog/BariatricBlog.tsx';
 import RoboticSurgeryDelhiNCR from './pages/blog/RoboticSurgeryDelhiNCR.tsx';
 import RoboticBariatricSurgeryGhaziabad from './pages/blog/RoboticBariatricSurgeryGhaziabad.tsx';
 import GastrointestinalSurgeryGhaziabad from './pages/blog/GastrointestinalSurgeryGhaziabad.tsx';
 import GallbladderStonesTreatmentGhaziabad from './pages/blog/GallbladderStonesTreatmentGhaziabad.tsx';
+import RoboticBikiniLineCholecystectomyGhaziabad from './pages/blog/RoboticBikiniLineCholecystectomyGhaziabad.tsx';
+
 export default function App() {
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
-        <ScrollToTop/>
+      <ScrollToTop />
       <SeoManager />
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
           <Route path="/services" element={<Services />} />
           <Route path="/services/tele-robotic-surgery" element={<TeleRoboticSurgery />} />
+
           {/* General / laparoscopic */}
           <Route path="/services/gallbladder-surgery" element={<GallbladderSurgery />} />
           <Route path="/services/hernia-surgery" element={<HerniaSurgery />} />
@@ -70,26 +73,26 @@ export default function App() {
           <Route path="/doctors/dr-vikrant-sharma" element={<DrVikrantSharma />} />
           <Route path="/contact" element={<Contact />} />
 
+          {/* Blog */}
+          <Route path="/blog" element={<BlogIndex />} />
+          <Route path="/blog/sleeve-gastrectomy-vs-gastric-bypass" element={<SleeveVsBypassBlog />} />
+          <Route path="/blog/laparoscopic-vs-robotic-surgery" element={<LaparoscopicVsRoboticSurgery />} />
+          <Route path="/blog/hernia-signs-and-symptoms" element={<HerniaSignsAndSymptoms />} />
+          <Route path="/blog/robotic-bariatric-surgery" element={<BariacticBlog />} />
+          <Route path="/blog/robotic-surgery-delhi-ncr" element={<RoboticSurgeryDelhiNCR />} />
+          <Route path="/blog/robotic-bariatric-surgery-ghaziabad" element={<RoboticBariatricSurgeryGhaziabad />} />
+          <Route path="/blog/gastrointestinal-surgery-ghaziabad-delhi-ncr" element={<GastrointestinalSurgeryGhaziabad />} />
+          <Route path="/blog/gallbladder-stones-treatment-ghaziabad" element={<GallbladderStonesTreatmentGhaziabad />} />
+          <Route path="/blog/robotic-bikini-line-cholecystectomy-ghaziabad" element={<RoboticBikiniLineCholecystectomyGhaziabad />} />
+
           {/* Redirects from old slugs */}
           <Route path="/services/stomach-surgery" element={<Navigate to="/services/stomach-cancer-surgery" replace />} />
           <Route path="/services/mini-gastric-bypass" element={<Navigate to="/services/robotic-mini-gastric-bypass" replace />} />
           <Route path="/services/roux-en-gastric-bypass" element={<Navigate to="/services/robotic-roux-en-y-gastric-bypass" replace />} />
           <Route path="/services/benign-uterine-ovarian-disorders" element={<Navigate to="/services/benign-disorders-uterus-ovaries" replace />} />
-          <Route path="/blog/robotic-surgery-delhi-ncr" element={<RoboticSurgeryDelhiNCR />} />
-          <Route path="/blog/robotic-bariatric-surgery-ghaziabad" element={<RoboticBariatricSurgeryGhaziabad />} />
-          <Route path="/blog/gastrointestinal-surgery-ghaziabad-delhi-ncr" element={<GastrointestinalSurgeryGhaziabad />} />
+          <Route path="/blog/bariatric-surgery" element={<Navigate to="/blog/robotic-bariatric-surgery" replace />} />
 
           <Route path="*" element={<NotFound />} />
-          <Route
-  path="/blog/sleeve-gastrectomy-vs-gastric-bypass"
-  element={<SleeveVsBypassBlog />}
-/>
-  <Route path="/blog/laparoscopic-vs-robotic-surgery" element={<LaparoscopicVsRoboticSurgery />} />
-  <Route path="/blog/hernia-signs-and-symptoms" element={<HerniaSignsAndSymptoms />} />
-  <Route path="/blog" element={<BlogIndex />} />
-  <Route path="/blog/robotic-bariatric-surgery" element={<BariacticBlog />} />
-     <Route path="/blog/bariatric-surgery" element={<Navigate to="/blog/robotic-bariatric-surgery" replace />} />
-     <Route path="/blog/gallbladder-stones-treatment-ghaziabad" element={<GallbladderStonesTreatmentGhaziabad />} />
         </Route>
       </Routes>
     </BrowserRouter>

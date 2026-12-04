@@ -9,6 +9,15 @@ import { Link } from "react-router-dom";
 // Add new posts here (newest first)
 const posts = [
   {
+    slug: "robotic-bikini-line-cholecystectomy-ghaziabad",
+    category: "Gallbladder",
+    readTime: "6 min read",
+    title: "Robotic Bikini Line Cholecystectomy in Ghaziabad: Gallbladder Surgery With Scars You Won't See",
+    excerpt:
+      "Gallbladder removal through tiny cuts hidden below the waistline. What it is, who it suits, and what recovery looks like.",
+    date: "2026-12-04",
+  },
+  {
   slug:"gallbladder-stones-treatment-ghaziabad",
   title: "Best Treatment for Gallbladder Stones in Ghaziabad: When Is Surgery Needed?",
   excerpt:

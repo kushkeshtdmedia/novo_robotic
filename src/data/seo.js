@@ -125,6 +125,12 @@ export const seoData = {
     "Gallbladder stones in Ghaziabad? Learn the symptoms, causes, tests and best treatment, and when laparoscopic or robotic gallbladder surgery is needed. Simple patient guide.",
 },
 
+"/blog/robotic-bikini-line-cholecystectomy-ghaziabad": {
+  title: "Robotic Bikini Line Cholecystectomy in Ghaziabad | Novo",
+  description:
+    "Gallbladder stones? Robotic bikini line cholecystectomy in Ghaziabad removes the gallbladder through tiny cuts hidden below the waistline. Faster recovery.",
+  ogType: "article",
+},
 };
 
 export const getSeo = (pathname) => seoData[pathname] ?? seoData['/'];
