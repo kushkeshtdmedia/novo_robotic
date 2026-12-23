@@ -8,6 +8,15 @@ import { Link } from "react-router-dom";
 
 // Add new posts here (newest first)
 const posts = [
+    {
+    slug: "robotic-surgery-vs-tele-robotic-surgery",
+    category: "Robotic Surgery",
+    readTime: "7 min read",
+    title: "Robotic Surgery vs Tele-Robotic Surgery: What's the Difference?",
+    excerpt:
+      "Same robot, same small cuts, but the surgeon may be in another city. How each works, what keeps telesurgery safe, and who benefits.",
+    date: "2026-12-23",
+  },
   {
     slug: "robotic-bikini-line-cholecystectomy-ghaziabad",
     category: "Gallbladder",

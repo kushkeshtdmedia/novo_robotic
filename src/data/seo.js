@@ -131,6 +131,12 @@ export const seoData = {
     "Gallbladder stones? Robotic bikini line cholecystectomy in Ghaziabad removes the gallbladder through tiny cuts hidden below the waistline. Faster recovery.",
   ogType: "article",
 },
+"/blog/robotic-surgery-vs-tele-robotic-surgery": {
+  title: "Robotic Surgery vs Tele-Robotic Surgery: Key Differences",
+  description:
+    "Robotic surgery vs tele-robotic surgery, explained simply: who controls the robot, how safe each is, and which patients benefit. Novo Robotic, Ghaziabad.",
+  ogType: "article",
+},
 };
 
 export const getSeo = (pathname) => seoData[pathname] ?? seoData['/'];

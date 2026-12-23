@@ -28,6 +28,7 @@ const validRoutes = new Set([
   '/blog/gastrointestinal-surgery-ghaziabad-delhi-ncr',
   '/blog/gallbladder-stones-treatment-ghaziabad',
   '/blog/robotic-bikini-line-cholecystectomy-ghaziabad',
+    '/blog/robotic-surgery-vs-tele-robotic-surgery',
 ]);
 
 const today = new Date().toISOString().split('T')[0];

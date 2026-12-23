@@ -33,6 +33,7 @@ import RoboticBariatricSurgeryGhaziabad from './pages/blog/RoboticBariatricSurge
 import GastrointestinalSurgeryGhaziabad from './pages/blog/GastrointestinalSurgeryGhaziabad.tsx';
 import GallbladderStonesTreatmentGhaziabad from './pages/blog/GallbladderStonesTreatmentGhaziabad.tsx';
 import RoboticBikiniLineCholecystectomyGhaziabad from './pages/blog/RoboticBikiniLineCholecystectomyGhaziabad.tsx';
+import RoboticVsTeleRoboticSurgery from './pages/blog/RoboticVsTeleRoboticSurgery.tsx';
 
 export default function App() {
   return (
@@ -91,7 +92,7 @@ export default function App() {
           <Route path="/services/roux-en-gastric-bypass" element={<Navigate to="/services/robotic-roux-en-y-gastric-bypass" replace />} />
           <Route path="/services/benign-uterine-ovarian-disorders" element={<Navigate to="/services/benign-disorders-uterus-ovaries" replace />} />
           <Route path="/blog/bariatric-surgery" element={<Navigate to="/blog/robotic-bariatric-surgery" replace />} />
-
+          <Route path="/blog/robotic-surgery-vs-tele-robotic-surgery" element={<RoboticVsTeleRoboticSurgery />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
